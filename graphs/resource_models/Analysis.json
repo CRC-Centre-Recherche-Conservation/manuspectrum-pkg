@@ -169,8 +169,8 @@
                     "graph_id": "60c85aba-f079-45bc-997f-21cdd4f77b6d",
                     "helpenabled": true,
                     "helptext": {
-                        "en": "<p>In <strong>Component observed by Analysis</strong>, choose the Component measured (an initial, the ink of the text, the parchment, an illumination\u2026); choose the whole Document only when no Component fits. The Component already carries the folio.</p><p>In <strong>Localisation of Analysis in Object observed</strong>, open the document's image and draw the measured zone: a point for a spot, a rectangle for a mapped area. Give it a <strong>Label</strong>, the measurement point code (e.g. <code>X01</code>), its <strong>Author</strong> and, if useful, a <strong>Note</strong> that adds something the Component does not say (e.g. <em>edge of the letter, gold avoided</em>).</p><p>Without a drawn zone, the analysis cannot be placed on the image on the public site.</p>",
-                        "fr": "<p>Dans <strong>Composant observ\u00e9 par l'analyse</strong>, choisissez le Composant mesur\u00e9 (une initiale, l'encre du texte, le parchemin, une enluminure\u2026) ; ne choisissez le Document entier que si aucun Composant ne convient. Le Composant porte d\u00e9j\u00e0 le folio.</p><p>Dans <strong>Localisation de l'analyse dans l'objet observ\u00e9</strong>, ouvrez l'image du document et dessinez la zone mesur\u00e9e : un point pour une mesure ponctuelle, un rectangle pour une zone cartographi\u00e9e. Donnez-lui un <strong>Libell\u00e9</strong>, le code du point de mesure (ex. <code>X01</code>), son <strong>Auteur</strong> et, si utile, une <strong>Note</strong> qui apporte ce que le Composant ne dit pas (ex. <em>bord de la lettre, or \u00e9vit\u00e9</em>).</p><p>Sans zone dessin\u00e9e, l'analyse ne peut pas \u00eatre plac\u00e9e sur l'image sur le site public.</p>"
+                        "en": "<p>In <strong>Component observed by Analysis</strong>, choose the Component measured (an initial, the ink of the text, the parchment, an illumination\u2026). When one measurement covers several Components (a zone over the ink and the parchment, a spot on an initial and its gold), choose each of them: they belong to the same Document. Choose the whole Document only when no Component fits, and then alone. The Component already carries the folio.</p><p>In <strong>Localisation of Analysis in Object observed</strong>, open the document's image and draw the measured zone: a point for a spot, a rectangle for a mapped area. Give it a <strong>Label</strong>, the measurement point code (e.g. <code>X01</code>), its <strong>Author</strong> and, if useful, a <strong>Note</strong> that adds something the Component does not say (e.g. <em>edge of the letter, gold avoided</em>).</p><p>Without a drawn zone, the analysis cannot be placed on the image on the public site.</p>",
+                        "fr": "<p>Dans <strong>Composant observ\u00e9 par l'analyse</strong>, choisissez le Composant mesur\u00e9 (une initiale, l'encre du texte, le parchemin, une enluminure\u2026). Si une m\u00eame mesure porte sur plusieurs Composants (une zone qui couvre l'encre et le parchemin, un point sur une initiale et son or), choisissez-les tous : ils appartiennent au m\u00eame Document. Ne choisissez le Document entier que si aucun Composant ne convient, et alors seul. Le Composant porte d\u00e9j\u00e0 le folio.</p><p>Dans <strong>Localisation de l'analyse dans l'objet observ\u00e9</strong>, ouvrez l'image du document et dessinez la zone mesur\u00e9e : un point pour une mesure ponctuelle, un rectangle pour une zone cartographi\u00e9e. Donnez-lui un <strong>Libell\u00e9</strong>, le code du point de mesure (ex. <code>X01</code>), son <strong>Auteur</strong> et, si utile, une <strong>Note</strong> qui apporte ce que le Composant ne dit pas (ex. <em>bord de la lettre, or \u00e9vit\u00e9</em>).</p><p>Sans zone dessin\u00e9e, l'analyse ne peut pas \u00eatre plac\u00e9e sur l'image sur le site public.</p>"
                     },
                     "helptitle": {
                         "en": "Locating the analysis on the document",
@@ -1967,7 +1967,7 @@
                     "sortorder": 0,
                     "source_identifier_id": null,
                     "visible": true,
-                    "widget_id": "31f3728c-7613-11e7-a139-784f435179ea"
+                    "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
                 },
                 {
                     "card_id": "3c83c602-fa58-428b-894c-e2eae044e779",
@@ -4307,7 +4307,7 @@
                         "searchDsl": "",
                         "searchString": ""
                     },
-                    "datatype": "resource-instance",
+                    "datatype": "resource-instance-list",
                     "description": "component or document measured by the analysis",
                     "exportable": true,
                     "fieldname": null,
