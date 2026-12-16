@@ -98,7 +98,7 @@
                 {
                     "active": true,
                     "cardid": "482ac8ec-2b24-4030-a4e4-6b132c486d6b",
-                    "component_id": "4e40b397-d6bc-4660-a398-4a72c90dba07",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
                     "config": null,
                     "constraints": [],
                     "cssclass": null,
@@ -106,8 +106,8 @@
                     "graph_id": "60c85aba-f079-45bc-997f-21cdd4f77b6d",
                     "helpenabled": true,
                     "helptext": {
-                        "en": "<p>Upload JPEG, PNG or BMP images (10 MB max per file). Each file is saved as its own entry.</p><p><strong>TIFF files are not accepted here:</strong> web browsers cannot display them, so they would show as broken images in the editor and in the report.</p><p>Convert the image to JPEG or PNG before uploading. Keep the original TIFF in your data repository and give its link in <em>Data Resource \u203a Dataset (URL)</em>.</p>",
-                        "fr": "<p>D\u00e9posez des images JPEG, PNG ou BMP (10 Mo maximum par fichier). Chaque fichier est enregistr\u00e9 comme une entr\u00e9e distincte.</p><p><strong>Les fichiers TIFF ne sont pas accept\u00e9s ici :</strong> les navigateurs ne savent pas les afficher, ils appara\u00eetraient comme des images cass\u00e9es dans l'\u00e9diteur et dans la fiche.</p><p>Convertissez l'image en JPEG ou PNG avant de la d\u00e9poser. Conservez le TIFF d'origine dans votre entrep\u00f4t de donn\u00e9es et indiquez son lien dans <em>Ressource de donn\u00e9es \u203a Jeu de donn\u00e9es (URL)</em>.</p>"
+                        "en": "<p>Upload JPEG, PNG or BMP images (10 MB max per file, up to 10 files per entry). Before saving, fill in the <strong>Alternative text</strong> of each image, a short description of what it shows: an image without one is refused.</p><p><strong>TIFF files are not accepted here:</strong> web browsers cannot display them, so they would show as broken images in the editor and in the report.</p><p>Convert the image to JPEG or PNG before uploading. Keep the original TIFF in your data repository and give its link in <em>Data Resource \u203a Dataset (URL)</em>.</p>",
+                        "fr": "<p>D\u00e9posez des images JPEG, PNG ou BMP (10 Mo maximum par fichier, 10 fichiers au plus par entr\u00e9e). Avant d'enregistrer, remplissez le <strong>Texte alternatif</strong> de chaque image, une courte description de ce qu'elle montre : une image sans texte alternatif est refus\u00e9e.</p><p><strong>Les fichiers TIFF ne sont pas accept\u00e9s ici :</strong> les navigateurs ne savent pas les afficher, ils appara\u00eetraient comme des images cass\u00e9es dans l'\u00e9diteur et dans la fiche.</p><p>Convertissez l'image en JPEG ou PNG avant de la d\u00e9poser. Conservez le TIFF d'origine dans votre entrep\u00f4t de donn\u00e9es et indiquez son lien dans <em>Ressource de donn\u00e9es \u203a Jeu de donn\u00e9es (URL)</em>.</p>"
                     },
                     "helptitle": {
                         "en": "Accepted image formats",
